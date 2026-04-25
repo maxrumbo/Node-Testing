@@ -1,30 +1,30 @@
 # Node Testing Repository
 
-Repository ini berisi serangkaian latihan untuk menguasai best practices dalam pengembangan aplikasi Node.js, mencakup penulisan komentar, code style, dan testing.
+This repository contains a series of exercises to master best practices in Node.js application development, including writing comments, code style, and testing.
 
-## Daftar Tugas
+## Task List
 
-### Tugas Wajib
-1. **01-writing-comments** - Mempelajari teknik penulisan komentar yang efektif
-2. **02-code-style** - Menerapkan standar code style yang konsisten
-3. **03-writing-test** - Pengenalan dasar unit testing dengan Node.js
+### Required Tasks
+1. **01-writing-comments** - Learn effective comment-writing techniques
+2. **02-code-style** - Apply consistent code style standards
+3. **03-writing-test** - Introduction to basic unit testing in Node.js
 
-### Tugas Opsional
-4. **optional-04-oop** - Implementasi Object-Oriented Programming
-5. **optional-05-recursive** - Teknik pemrograman rekursif
-6. **optional-06-full-coverage-testing** - Strategi full test coverage
-7. **optional-07-real-world-scenario** - Studi kasus real-world dengan testing
+### Optional Tasks
+4. **optional-04-oop** - Object-Oriented Programming implementation
+5. **optional-05-recursive** - Recursive programming techniques
+6. **optional-06-full-coverage-testing** - Full test coverage strategies
+7. **optional-07-real-world-scenario** - Real-world testing case study
 
-Untuk mengerjakan tugas:
+To work on a task:
 
 ```bash
-# 1. Masuk ke folder tugas
+# 1. Go to the task folder
 cd 03-writing-test
 
-# 2. Install dependencies (jika diperlukan)
+# 2. Install dependencies (if needed)
 npm install
 
-# 3. Jalankan test untuk verifikasi solusi
+# 3. Run tests to verify your solution
 npm test
 ```
 ## Progress
