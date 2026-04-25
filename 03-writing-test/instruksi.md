@@ -1,15 +1,15 @@
-# Asesmen menulis kode pengujian
+# Test Writing Assessment
 
-## Instruksi pengerjaan
+## Instructions
 
-1. Buka berkas `index.js`.
-2. Pahami kode dari fungsi `sum` yang ada di berkas tersebut.
-3. Buka berkas `index.test.js`.
-4. Tulis kode untuk menguji hasil dari fungsi `sum`.
+1. Open `index.js`.
+2. Understand the `sum` function code in that file.
+3. Open `index.test.js`.
+4. Write test code to verify the output of the `sum` function.
 
-## Aturan pengerjaan
+## Rules
 
-1. Dilarang untuk mengubah kode yang terdapat di berkas `index.js` dan `package.json`.
-2. Anda hanya boleh memanfaatkan module `node:test` dan `node:assert`; atau `bun:test` untuk melakukan pengujian.
+1. You are not allowed to modify code in `index.js` and `package.json`.
+2. You may only use `node:test` and `node:assert`, or `bun:test`, for testing.
 
 

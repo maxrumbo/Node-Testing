@@ -1,13 +1,13 @@
-# Asesmen Recursive - Menghitung Faktorial dan Deret Fibonacci
-Anda diminta untuk membuat dua fungsi menggunakan rekursi di dalam bahasa pemrograman JavaScript:
-1. Fungsi untuk menghitung faktor atau dari sebuah bilangan bulat positif.
-2. Fungsi untuk menghasilkan deret Fibonacci hingga elemen ke-n.
+# Recursive Assessment - Factorial and Fibonacci Sequence
+You are asked to create two functions using recursion in JavaScript:
+1. A function to calculate the factorial of a positive integer.
+2. A function to generate the Fibonacci sequence up to the n-th element.
 
-## Ketentuan
-1. Fungsi harus diimplementasikan menggunakan teknik rekursi.
-2. Kode harus dipecah ke dalam beberapa modul JavaScript. Mohon untuk manfaatkan berkas JavaScript yang sudah tersedia.
+## Requirements
+1. The functions must be implemented using recursion.
+2. Split the code into multiple JavaScript modules. Use the JavaScript files that are already provided.
 
-## Informasi lainnya
-1. Untuk memahami Fibonacci, silakan pelajari di: [Bilangan_Fibonacci](https://id.wikipedia.org/wiki/Bilangan_Fibonacci).
-2. Untuk memahami Faktorial, silakan pelajari di: [Faktorial](https://id.wikipedia.org/wiki/Faktorial).
+## Additional information
+1. To understand Fibonacci, read: [Fibonacci Number](https://en.wikipedia.org/wiki/Fibonacci_number).
+2. To understand factorial, read: [Factorial](https://en.wikipedia.org/wiki/Factorial).
 

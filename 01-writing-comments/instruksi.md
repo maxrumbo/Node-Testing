@@ -1,17 +1,17 @@
-# Asesmen menulis komentar di JavaScript
+# JavaScript Comment Writing Assessment
 
-## Instruksi pengerjaan `01-writing-comments`
-Kerjakan tugas berikut untuk menyelesaikan _task_ `01-writing-comments`:
-1. Buka berkas `index.js` dan tuliskan "username" akun Dicoding Anda dalam bentuk **komentar satu baris**.
-2. Buka berkas `index.js` dan tuliskan teks di bawah ini dalam bentuk **komentar banyak baris**.
+## Instructions for `01-writing-comments`
+Complete the following tasks to finish `01-writing-comments`:
+1. Open `index.js` and write your Dicoding account username as a **single-line comment**.
+2. Open `index.js` and write the text below as a **multi-line comment**.
 
 ```text
-Goal tahun ini:
-1. Belajar JavaScript.
-2. Menjadi Front-End atau Back-End Developer.
+This year's goals:
+1. Learn JavaScript.
+2. Become a Front-End or Back-End Developer.
 ```
 
-## Cara mengetahui username Dicoding
-1. Buka halaman pengaturan akun Dicoding dengan klik url [https://www.dicoding.com/settings/profile](https://www.dicoding.com/settings/profile).
-2. Jika belum login, silakan login dengan akun Dicoding yang Anda miliki.
-4. Anda bisa lihat pada bagian kolom Username dan menyalinnya.
+## How to find your Dicoding username
+1. Open your Dicoding account settings page at [https://www.dicoding.com/settings/profile](https://www.dicoding.com/settings/profile).
+2. If you are not logged in, log in with your Dicoding account.
+3. Check the Username field and copy it.
